@@ -4,7 +4,7 @@ A simple HTTP service that is tested, packaged in a Docker image and automatical
 
 The specification is in [SPEC.md](SPEC.md).
 
-Live app available on: https://celtra-homework-0d0b6b4c5457.herokuapp.com/demo/data
+~~Live app available on: https://celtra-homework-0d0b6b4c5457.herokuapp.com/demo/data~~
 
 Example of data returned:
 ```json
